@@ -1,0 +1,12 @@
+instancia creada con IP 18.204.225.244 
+Instancia IP 18.204.225.244 Destruida 
+instancia creada con IP 54.167.4.11 
+Instancia IP 54.167.4.11 Destruida 
+instancia creada con IP 100.53.14.118 
+Instancia IP 100.53.14.118 Destruida 
+instancia creada con IP 3.95.63.134 
+Instancia IP 3.95.63.134 Destruida 
+instancia creada con IP 52.23.224.248 
+Instancia IP 52.23.224.248 Destruida 
+instancia creada con IP 34.224.40.180 
+Instancia IP 100.55.25.6 Destruida 
